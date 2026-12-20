@@ -17,7 +17,19 @@
 
 ## 收录曲目
 
-- 新增《平安夜》琶音伴奏、《铃儿响叮当》双手副歌和《雅克兄弟》三声部轮奏。
+### 1.1.0 新增钢琴改编
+
+| 曲目 | 时长 | 编配 |
+| --- | --- | --- |
+| 星际穿越 · Interstellar — Day One | 4 分 37 秒 | 反复的 E 音贯穿全曲，中段逐渐加入低音与分解和弦，结尾回到单音 |
+| 友谊地久天长 · Auld Lang Syne | 3 分 01 秒 | 苏格兰民谣，含前奏、主歌、副歌、高八度变奏和尾声 |
+| ❀ | 2 分 09 秒 | Xyisx 作品，按回响版改写为 A 小调双手钢琴，保留渐强和尾奏 |
+
+三首均为练习编配，速度、音符和声部经过调整。曲包不含参考录音。
+
+### 1.0.0 的 14 首曲目
+
+- 《平安夜》琶音伴奏、《铃儿响叮当》双手副歌和《雅克兄弟》三声部轮奏。
 - 贝多芬《月光奏鸣曲》第一、第二、第三乐章，均为完整乐章。
 - 8 首简易练习曲包括《致爱丽丝》《D 大调卡农》《欢乐颂》《小星星》《绿袖子》《四季 · 春》《新世界交响曲 · 归家》《生日快乐》。
 
@@ -43,4 +55,7 @@
 
 ## 署名
 
-[《月光奏鸣曲》三个乐章](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=276) 由 Stewart Holmes 编订，来自 Mutopia #276。根据 MIDI 转换成钢琴按键事件，调整了速度、力度和触键时长。这三份乐谱数据按 [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) 共享。其他曲目由经典旋律编写成练习用按键序列。
+[《月光奏鸣曲》三个乐章](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=276) 由 Stewart Holmes 编订，来自 Mutopia #276。根据 MIDI 转换成钢琴按键事件，调整了速度、力度和触键时长。这三份乐谱数据按 [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) 共享。首版另外 11 首曲目由经典旋律编写成练习用按键序列。
+
+
+《Day One》由 Hans Zimmer 作曲，参考 [BiBiPiano 编配和演奏的钢琴版](https://www.bilibili.com/video/BV1vi4y1K7oA/)，经音高识别后调整声部、起音时间、力度及延音。《❀》原作来自 [Xyisx](https://music.163.com/song?id=2127993976)，参考[回响版](https://www.bilibili.com/video/BV1mZ421N7Ww/)的旋律和和声编写钢琴变奏。两首作品的原作及参考编配权利归各自权利人所有。
